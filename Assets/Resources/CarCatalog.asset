@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 852ce55e47c9baf48a80dee7a2aaa729, type: 3}
+  m_Name: CarCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::SpeedClone.Data.CarCatalog
+  cars:
+  - id: car_1_1
+    displayName: Car 1
+    sourceAssetPath: Assets/Modals/1/Untitled.fbx
+    modelPrefab: {fileID: 919132149155446097, guid: 74c4bdc4a8b312d4c9f7aefab5db9951, type: 3}
+    handling:
+      maxForwardSpeed: 34
+      maxReverseSpeed: 11
+      acceleration: 19
+      reverseAcceleration: 10.5
+      brakeForce: 25
+      steerAngleAtLowSpeed: 112
+      steerAngleAtHighSpeed: 50
+      normalLateralGrip: 4.8
+      driftLateralGrip: 1.95
+      driftSteerMultiplier: 1.2
+      minimumDriftSpeed: 8
+      maxNitro: 105
+      nitroGainPerSecond: 18
+      nitroDrainPerSecond: 30
+      minimumNitroToBoost: 5
+      nitroAccelerationBonus: 10
+      nitroTopSpeedBonus: 8
+      visualDriftLeanAngle: 12
+      visualLeanSmoothing: 8
+    nitroColor: {r: 0.35, g: 0.85, b: 1, a: 1}
+    driftSmokeColor: {r: 0.82, g: 0.9, b: 1, a: 0.9}
+  - id: car_2_2
+    displayName: Car 2
+    sourceAssetPath: Assets/Modals/2/Untitled1.fbx
+    modelPrefab: {fileID: 919132149155446097, guid: 04580f7665ca79147ab6723767b7e8b5, type: 3}
+    handling:
+      maxForwardSpeed: 32.5
+      maxReverseSpeed: 10
+      acceleration: 18
+      reverseAcceleration: 10
+      brakeForce: 24
+      steerAngleAtLowSpeed: 118
+      steerAngleAtHighSpeed: 54
+      normalLateralGrip: 4.2
+      driftLateralGrip: 1.45
+      driftSteerMultiplier: 1.35
+      minimumDriftSpeed: 7
+      maxNitro: 95
+      nitroGainPerSecond: 20
+      nitroDrainPerSecond: 28
+      minimumNitroToBoost: 4
+      nitroAccelerationBonus: 9
+      nitroTopSpeedBonus: 7
+      visualDriftLeanAngle: 14
+      visualLeanSmoothing: 9
+    nitroColor: {r: 1, g: 0.55, b: 0.22, a: 1}
+    driftSmokeColor: {r: 1, g: 0.88, b: 0.76, a: 0.9}
+  - id: car_3_3
+    displayName: Car 3
+    sourceAssetPath: Assets/Modals/3/Untitled.fbx
+    modelPrefab: {fileID: 919132149155446097, guid: 93606871ae65f05448b4d7b98d9694e7, type: 3}
+    handling:
+      maxForwardSpeed: 35.5
+      maxReverseSpeed: 10
+      acceleration: 20
+      reverseAcceleration: 10
+      brakeForce: 24
+      steerAngleAtLowSpeed: 104
+      steerAngleAtHighSpeed: 46
+      normalLateralGrip: 5
+      driftLateralGrip: 2.1
+      driftSteerMultiplier: 1.15
+      minimumDriftSpeed: 8.5
+      maxNitro: 90
+      nitroGainPerSecond: 16
+      nitroDrainPerSecond: 34
+      minimumNitroToBoost: 5
+      nitroAccelerationBonus: 12
+      nitroTopSpeedBonus: 10
+      visualDriftLeanAngle: 11
+      visualLeanSmoothing: 8
+    nitroColor: {r: 0.55, g: 1, b: 0.42, a: 1}
+    driftSmokeColor: {r: 0.86, g: 1, b: 0.82, a: 0.9}
+  - id: car_4_4
+    displayName: Car 4
+    sourceAssetPath: Assets/Modals/4/Untitled4.fbx
+    modelPrefab: {fileID: 919132149155446097, guid: 6c7b6123073f53145bdc0a60bb650cea, type: 3}
+    handling:
+      maxForwardSpeed: 37
+      maxReverseSpeed: 10.5
+      acceleration: 17.5
+      reverseAcceleration: 9
+      brakeForce: 23
+      steerAngleAtLowSpeed: 98
+      steerAngleAtHighSpeed: 42
+      normalLateralGrip: 5.4
+      driftLateralGrip: 2.4
+      driftSteerMultiplier: 1.05
+      minimumDriftSpeed: 9
+      maxNitro: 110
+      nitroGainPerSecond: 15
+      nitroDrainPerSecond: 26
+      minimumNitroToBoost: 6
+      nitroAccelerationBonus: 9
+      nitroTopSpeedBonus: 11
+      visualDriftLeanAngle: 10
+      visualLeanSmoothing: 7
+    nitroColor: {r: 0.9, g: 0.42, b: 1, a: 1}
+    driftSmokeColor: {r: 0.95, g: 0.82, b: 1, a: 0.9}
+  - id: car_5_5
+    displayName: Car 5
+    sourceAssetPath: Assets/Modals/5/Untitled.fbx
+    modelPrefab: {fileID: 919132149155446097, guid: a9befd4c3ec183140aba8c89d7d90b95, type: 3}
+    handling:
+      maxForwardSpeed: 34
+      maxReverseSpeed: 11
+      acceleration: 19
+      reverseAcceleration: 10.5
+      brakeForce: 25
+      steerAngleAtLowSpeed: 112
+      steerAngleAtHighSpeed: 50
+      normalLateralGrip: 4.8
+      driftLateralGrip: 1.95
+      driftSteerMultiplier: 1.2
+      minimumDriftSpeed: 8
+      maxNitro: 105
+      nitroGainPerSecond: 18
+      nitroDrainPerSecond: 30
+      minimumNitroToBoost: 5
+      nitroAccelerationBonus: 10
+      nitroTopSpeedBonus: 8
+      visualDriftLeanAngle: 12
+      visualLeanSmoothing: 8
+    nitroColor: {r: 0.35, g: 0.85, b: 1, a: 1}
+    driftSmokeColor: {r: 0.82, g: 0.9, b: 1, a: 0.9}
+  - id: car_6_6
+    displayName: Car 6
+    sourceAssetPath: Assets/Modals/6/Untitled.fbx
+    modelPrefab: {fileID: 919132149155446097, guid: 9957c3661fd0dbd41aa2b6688dc56fcb, type: 3}
+    handling:
+      maxForwardSpeed: 32.5
+      maxReverseSpeed: 10
+      acceleration: 18
+      reverseAcceleration: 10
+      brakeForce: 24
+      steerAngleAtLowSpeed: 118
+      steerAngleAtHighSpeed: 54
+      normalLateralGrip: 4.2
+      driftLateralGrip: 1.45
+      driftSteerMultiplier: 1.35
+      minimumDriftSpeed: 7
+      maxNitro: 95
+      nitroGainPerSecond: 20
+      nitroDrainPerSecond: 28
+      minimumNitroToBoost: 4
+      nitroAccelerationBonus: 9
+      nitroTopSpeedBonus: 7
+      visualDriftLeanAngle: 14
+      visualLeanSmoothing: 9
+    nitroColor: {r: 1, g: 0.55, b: 0.22, a: 1}
+    driftSmokeColor: {r: 1, g: 0.88, b: 0.76, a: 0.9}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 825928a120985f6468d6689dd797863b, type: 3}
+  m_Name: MapCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::SpeedClone.Data.MapCatalog
+  maps:
+  - id: training_map
+    displayName: Training Map
+    sourceAssetPath: 
+    raceSceneName: SampleScene
+    mapPrefab: {fileID: 0}
+  - id: race_map_2
+    displayName: Race Map 2
+    sourceAssetPath: 
+    raceSceneName: RaceMapScene2
+    mapPrefab: {fileID: 0}
+  - id: map_1_1
+    displayName: Map 1
+    sourceAssetPath: Assets/Modals/Map/1/Untitled1.fbx
+    raceSceneName: RaceMapScene
+    mapPrefab: {fileID: 919132149155446097, guid: 12e31f06a42e2d94db30695bf9c290d0, type: 3}
